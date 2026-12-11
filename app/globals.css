@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+/* CRM table standard */
+table {
+  font-size: 13px;
+  color: #000;
+}
+
+table thead {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 100 !important;
+}
+
+table thead th {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 101 !important;
+  background: #f1f5f9 !important;
+}
+
+table tbody td {
+  height: 35px !important;
+  min-height: 35px !important;
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+  font-size: 13px !important;
+  line-height: 17px !important;
+  color: #000;
+  vertical-align: middle !important;
+}
+
+/* Keep CRM ID/link blue */
+table tbody td a,
+table tbody td .text-blue-700,
+table tbody td .text-blue-600 {
+  color: #1d4ed8 !important;
+}
+
+/* Keep badges unchanged */
+table .bg-indigo-600,
+table .bg-amber-500,
+table .bg-slate-400,
+table .bg-emerald-500,
+table .bg-red-500 {
+  color: #fff !important;
+}
