@@ -1,0 +1,1 @@
+3db73ad5dbfb647e9789d5bb04faba082ca6dff9fa46d02100ce4bcd0dc98abc  frontend/components/system/CatalogSetup.tsx
